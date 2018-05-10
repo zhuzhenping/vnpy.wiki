@@ -79,12 +79,16 @@ MongoDB客户端方面推荐使用
 # cp libboost_system.so   libboost_system.so.1.58.0
 ```
 
+打开vnpy/examples/VnTrader/run.py，把以下2行注释掉：
+    #if system == 'Linux':
+    #    me.addGateway(xtpGateway)
+
 ## 运行VnTrader
 
 完成以上安装步骤后，可以尝试运行VnTrader来检查是否成功安装了所有的环境，进入vnpy/examples/VnTrader，运行：
 
 ```python
-python run.py
+$python run.py
 ```
 
 出现下图所显示的界面，则说明安装成功：
