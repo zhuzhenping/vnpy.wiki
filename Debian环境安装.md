@@ -88,5 +88,5 @@ python run.py
 
 出现下图所显示的界面，则说明安装成功：
 
-![成功运行](http://cdn.sinacloud.net/vnpydoc/ubuntuinstall/41successnoctp.png)
+![成功运行]( )
 
