@@ -18,12 +18,12 @@
 #apt-get install mongodb
 
 
-使用apt-get安装编译API相关的工具：
+## 使用apt-get安装编译API相关的工具：
 
 #apt-get install git build-essential libboost-all-dev python-dev cmake
 
 
-##安装Anaconda
+## 安装Anaconda
 
 https://www.anaconda.com/download/#linux
 
@@ -32,7 +32,7 @@ https://repo.anaconda.com/archive/Anaconda2-5.1.0-Linux-x86_64.sh
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh
 
 
-##更新Anaconda：
+## 更新Anaconda：
 
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh -u
 
