@@ -12,6 +12,13 @@
 
 ## 安装Debian
 
+安装MongoDB
+#apt-get install mongodb
+
+使用apt-get安装编译API相关的工具：
+#apt-get install git build-essential libboost-all-dev python-dev cmake
+
+
 ##安装Miniconda
 
 https://conda.io/miniconda.html
@@ -30,29 +37,16 @@ $cd ~/miniconda2/envs
 
 ~/miniconda2/envs$ source activate vnpy
 
-
-## 安装依赖项
-
-执行如下命令分别安装
-
-```bash
-安装pip
-#easy_install --upgrade pip
-
-安装MongoDB
-#apt-get install mongodb
+升级pip
+(vnpy)*****:~/miniconda2/envs$ pip install --upgrade pip
 
 使用pip安装MongoDB驱动和Qt黑色主题
-#pip install pymongo qdarkstyle
+(vnpy)*****:~/miniconda2/envs$ pip install pymongo qdarkstyle
 
 
 
 安装ta-lib
-$conda install -c https://conda.anaconda.org/quantopian ta-lib
-
-
-使用apt-get安装编译API相关的工具：
-#apt-get install git build-essential libboost-all-dev python-dev cmake
+$ conda install -c https://conda.anaconda.org/quantopian ta-lib
 
 
 
