@@ -117,6 +117,23 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> 
 ```
 
+升级pip
+$ pip install --upgrade pip
+
+## 安装vn.py
+
+下载vn.py的最新发行版：[Releases](https://github.com/vnpy/vnpy/releases)
+
+解压zip后，打开terminal，运行install.sh脚本来安装vn.py：
+
+```bash
+$ bash install.sh
+
+```
+
+该脚本会自动安装vn.py的相关依赖库。 
+
+
 
 建立一个 conda 计算环境vnpy
 ```bash
@@ -130,8 +147,7 @@ $cd ~/miniconda2/envs
 ~/miniconda2/envs$ source activate vnpy
 
 .
-升级pip
-(vnpy)*****:~/miniconda2/envs$ pip install --upgrade pip
+
 
 
 使用pip安装MongoDB驱动和Qt黑色主题
@@ -144,18 +160,7 @@ $ conda install -c https://conda.anaconda.org/quantopian ta-lib
 
 
 
-## 安装vn.py
 
-下载vn.py的最新发行版：[Releases](https://github.com/vnpy/vnpy/releases)
-
-解压zip后，打开terminal，以管理员模式运行install.sh脚本来安装vn.py：
-
-```bash
-~/git/vnpy# bash install.sh
-
-```
-
-该脚本会自动安装vn.py的相关依赖库。 
 
 把vnpy/vnpy/api/ctp/文件下的vnctpmd.so和vnctptd.so两个文件复制到vnpy/examples/VnTrader/下面。 
 
