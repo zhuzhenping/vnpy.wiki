@@ -43,13 +43,18 @@ deb-src http://mirrors.163.com/debian-security stretch/updates main contrib non-
 
 ## 安装MongoDB
 
+```bash
+
 #apt-get install mongodb
 
+```
 
 ## 使用apt-get安装编译API相关的工具：
 
+```bash
 #apt-get install git build-essential libboost-all-dev python-dev cmake
 
+```bash
 
 ## 安装Anaconda
 
@@ -57,18 +62,19 @@ https://www.anaconda.com/download/#linux
 
 https://repo.anaconda.com/archive/Anaconda2-5.1.0-Linux-x86_64.sh
 
+```bash
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh
-
+```
 
 ## 更新Anaconda：
-
+```bash
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh -u
-
+```
 
 建立一个 conda 计算环境vnpy
-
+```bash
 $ conda create -n vnpy python=2.7
-
+```
 
 激活环境,使用 conda 安装 vnpy
 
