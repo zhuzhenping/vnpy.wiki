@@ -60,10 +60,11 @@ MongoDB客户端方面推荐使用
 
 下载vn.py的最新发行版：[Releases](https://github.com/vnpy/vnpy/releases)
 
-解压zip后，打开terminal，运行install.sh脚本来安装vn.py：
+解压zip后，打开terminal，以管理员模式运行install.sh脚本来安装vn.py：
 
 ```bash
-bash install.sh
+~/git/vnpy# bash install.sh
+
 ```
 
 该脚本会自动安装vn.py的相关依赖库。 
