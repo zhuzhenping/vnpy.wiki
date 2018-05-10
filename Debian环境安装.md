@@ -13,7 +13,7 @@
 ## 安装Debian
 
 
-##安装MongoDB
+## 安装MongoDB
 
 #apt-get install mongodb
 
