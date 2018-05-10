@@ -69,8 +69,15 @@ MongoDB客户端方面推荐使用
 该脚本会自动安装vn.py的相关依赖库。 
 
 把vnpy/vnpy/api/ctp/文件下的vnctpmd.so和vnctptd.so两个文件复制到vnpy/examples/VnTrader/下面。 
+
 把vnpy/vnpy/api/ib/ibapi/linux/build/lib/twsapi.so复制到/usr/lib/下面。
  
+#cd /usr/lib/x86_64-linux-gnu
+# cp libboost_python-py27.so libboost_python-py27.so.1.58.0
+# cp libboost_thread.so   libboost_thread.so.1.58.0
+# cp libboost_system.so   libboost_system.so.1.58.0
+
+
 ## 运行VnTrader
 
 完成以上安装步骤后，可以尝试运行VnTrader来检查是否成功安装了所有的环境，进入vnpy/examples/VnTrader，运行：
