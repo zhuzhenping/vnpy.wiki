@@ -133,12 +133,37 @@ $ bash install.sh
 
 该脚本会自动安装vn.py的相关依赖库。 
 
+把vnpy/vnpy/api/ctp/文件下的vnctpmd.so和vnctptd.so两个文件复制到~/anaconda2/lib/python2.7/site-packages/vnpy/api/ctp/下面。 
 
+如果vnpy/vnpy/api/ctp/没有vnctpmd.so和vnctptd.so这两个文件,则用bash build.sh编译生成。
+
+
+## 运行VnTrader
+
+完成以上安装步骤后，尝试运行VnTrader来检查是否成功安装了所有的环境，进入vnpy/examples/VnTrader，运行：
+
+```python
+$python run.py
+```
+
+出现错误提示：
+
+  File "/home/××××××/anaconda2/lib/python2.7/site-packages/vnpy/api/ib/__init__.py", line 3, in <module>
+    from vnib import *
+
+ImportError: twsapi.so: cannot open shared object file: No such file or directory
+
+
+把vnpy/vnpy/api/ib/ibapi/linux/build/lib/twsapi.so复制到~/anaconda2/lib/python2.7/site-packages/vnpy/api/ib/下面，无效果。
+
+
+把vnpy/vnpy/api/ib/ibapi/linux/build/lib/twsapi.so复制到/usr/lib下面，解决此问题。
 
 建立一个 conda 计算环境vnpy
 ```bash
 $ conda create -n vnpy python=2.7
 ```
+
 
 激活环境,使用 conda 安装 vnpy
 
@@ -159,12 +184,6 @@ $cd ~/miniconda2/envs
 $ conda install -c https://conda.anaconda.org/quantopian ta-lib
 
 
-
-
-
-把vnpy/vnpy/api/ctp/文件下的vnctpmd.so和vnctptd.so两个文件复制到vnpy/examples/VnTrader/下面。 
-
-把vnpy/vnpy/api/ib/ibapi/linux/build/lib/twsapi.so复制到/usr/lib/下面。
  
 ```
 #cd /usr/lib/x86_64-linux-gnu
@@ -177,13 +196,7 @@ $ conda install -c https://conda.anaconda.org/quantopian ta-lib
     #if system == 'Linux':
     #    me.addGateway(xtpGateway)
 
-## 运行VnTrader
 
-完成以上安装步骤后，可以尝试运行VnTrader来检查是否成功安装了所有的环境，进入vnpy/examples/VnTrader，运行：
-
-```python
-$python run.py
-```
 
 出现下图所显示的界面，则说明安装成功：
 
