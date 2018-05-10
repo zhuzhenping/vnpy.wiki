@@ -1,4 +1,4 @@
-**作者： zhu**
+**作者： zhuzhenping**
 
 **目录**
 - [安装Debian9](#安装Debian9)
