@@ -26,6 +26,10 @@ https://repo.anaconda.com/archive/Anaconda2-5.1.0-Linux-x86_64.sh
 
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh
 
+更新：
+
+$bash  Anaconda2-5.1.0-Linux-x86_64.sh -u
+
 
 建立一个 conda 计算环境vnpy
 
