@@ -72,11 +72,12 @@ MongoDB客户端方面推荐使用
 
 把vnpy/vnpy/api/ib/ibapi/linux/build/lib/twsapi.so复制到/usr/lib/下面。
  
+```
 #cd /usr/lib/x86_64-linux-gnu
 # cp libboost_python-py27.so libboost_python-py27.so.1.58.0
 # cp libboost_thread.so   libboost_thread.so.1.58.0
 # cp libboost_system.so   libboost_system.so.1.58.0
-
+```
 
 ## 运行VnTrader
 
