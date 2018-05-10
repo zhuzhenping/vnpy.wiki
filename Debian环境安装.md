@@ -91,7 +91,6 @@ $bash  Anaconda2-5.1.0-Linux-x86_64.sh
 ## 更新Anaconda：
 
 ```bash
-
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh -u
 
 ```
@@ -101,7 +100,6 @@ $bash  Anaconda2-5.1.0-Linux-x86_64.sh -u
 安装完毕之后执行如下命令让bash的配置文件即时生效
 
 '''bash
-
 source ~/.bashrc
 
 '''
@@ -109,7 +107,6 @@ source ~/.bashrc
 执行完之后执行python命令进行验证，如果安装成功会出现 "Anaconda"的字样：
 
 '''bash
-
 $ python
 
 Python 2.7.14 |Anaconda, Inc.| (default, Dec  7 2017, 17:05:42) 
