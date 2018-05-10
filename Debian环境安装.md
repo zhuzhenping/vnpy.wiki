@@ -48,6 +48,28 @@ deb-src http://mirrors.163.com/debian-security stretch/updates main contrib non-
 #apt-get install mongodb
 
 ```
+ MongoDB的数据文件和日志文件的具体位置：
+
+```bash
+$head /etc/mongodb.conf
+```
+
+会显示如下内容：
+
+```mongodb.conf
+# mongodb.conf
+
+# Where to store the data.
+dbpath=/var/lib/mongodb
+
+#where to log
+logpath=/var/log/mongodb/mongodb.log
+```
+
+dbpath 是数据文件存储路径，logpath 是日志文件存储路径。
+
+MongoDB客户端方面推荐使用 
+
 
 ## 使用apt-get安装编译API相关的工具：
 
@@ -99,27 +121,7 @@ $ conda install -c https://conda.anaconda.org/quantopian ta-lib
 
 ```
  
- MongoDB的数据文件和日志文件的具体位置：
 
-```bash
-$head /etc/mongodb.conf
-```
-
-会显示如下内容：
-
-```mongodb.conf
-# mongodb.conf
-
-# Where to store the data.
-dbpath=/var/lib/mongodb
-
-#where to log
-logpath=/var/log/mongodb/mongodb.log
-```
-
-dbpath 是数据文件存储路径，logpath 是日志文件存储路径。
-
-MongoDB客户端方面推荐使用 
 
 
 ## 安装vn.py
