@@ -12,11 +12,16 @@
 
 ## 安装Debian
 
-安装MongoDB
+
+##安装MongoDB
+
 #apt-get install mongodb
 
+
 使用apt-get安装编译API相关的工具：
+
 #apt-get install git build-essential libboost-all-dev python-dev cmake
+
 
 ##安装Anaconda
 
@@ -26,7 +31,8 @@ https://repo.anaconda.com/archive/Anaconda2-5.1.0-Linux-x86_64.sh
 
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh
 
-更新：
+
+##更新Anaconda：
 
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh -u
 
@@ -35,14 +41,17 @@ $bash  Anaconda2-5.1.0-Linux-x86_64.sh -u
 
 $ conda create -n vnpy python=2.7
 
+
 激活环境,使用 conda 安装 vnpy
 
 $cd ~/miniconda2/envs
 
 ~/miniconda2/envs$ source activate vnpy
 
+.
 升级pip
 (vnpy)*****:~/miniconda2/envs$ pip install --upgrade pip
+
 
 使用pip安装MongoDB驱动和Qt黑色主题
 (vnpy)*****:~/miniconda2/envs$ pip install pymongo qdarkstyle
