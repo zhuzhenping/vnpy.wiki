@@ -1,7 +1,7 @@
 **作者： zhu**
 
 **目录**
-- [安装Debian9](#安装Debian)
+- [安装Debian9](#安装Debian9)
 - [更新软件源](#更新软件源)
 - [安装Python](#安装Python)
 - [安装依赖项](#安装依赖项)
@@ -15,30 +15,25 @@
 
 ## 安装依赖项
 
-执行如下两行命令分别安装应用软件和pip的库
+执行如下命令分别安装
 
 ```bash
-sudo apt-get install mongodb
-sudo apt-get install libboost-all-dev
-sudo apt-get install cmake
-sudo apt-get install git 
- 
-```
- 
- 
-
-## 安装和配置MongoDB
+安装pip
+#easy_install --upgrade pip
 
 安装MongoDB
+#apt-get install mongodb
 
-```bash
-sudo apt-get install mongodb
+#apt-get install libboost-all-dev
+#apt-get install cmake
+#apt-get install git 
+ 
 ```
-
+ 
  MongoDB的数据文件和日志文件的具体位置：
 
 ```bash
-head /etc/mongodb.conf
+$head /etc/mongodb.conf
 ```
 
 会显示如下内容：
