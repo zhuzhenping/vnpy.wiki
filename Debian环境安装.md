@@ -6,7 +6,6 @@
 - [安装Python](#安装Python)
 - [安装依赖项](#安装依赖项)
 - [安装和配置MongoDB](#安装和配置MongoDB)
-- [准备编译工具](#准备编译工具)
 - [安装vn.py](#安装vn.py)
 - [运行VnTrader](#运行VnTrader)
 
