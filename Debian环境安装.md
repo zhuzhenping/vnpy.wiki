@@ -54,7 +54,7 @@ deb-src http://mirrors.163.com/debian-security stretch/updates main contrib non-
 ```bash
 #apt-get install git build-essential libboost-all-dev python-dev cmake
 
-```bash
+```
 
 ## 安装Anaconda
 
