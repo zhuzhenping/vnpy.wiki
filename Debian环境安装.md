@@ -24,10 +24,13 @@
 安装MongoDB
 #apt-get install mongodb
 
-#apt-get install libboost-all-dev
-#apt-get install cmake
-#apt-get install git 
- 
+使用pip安装MongoDB驱动和Qt黑色主题
+#pip install pymongo qdarkstyle
+
+
+使用apt-get安装编译API相关的工具：
+#apt-get install git build-essential libboost-all-dev python-dev cmake
+
 ```
  
  MongoDB的数据文件和日志文件的具体位置：
@@ -51,13 +54,6 @@ logpath=/var/log/mongodb/mongodb.log
 dbpath 是数据文件存储路径，logpath 是日志文件存储路径。
 
 MongoDB客户端方面推荐使用 
-
-## 准备编译工具
-
-```bash
-    apt-get install build-essential
-    apt-get install python-dev
-```
 
 
 ## 安装vn.py
