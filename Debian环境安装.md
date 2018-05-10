@@ -92,21 +92,20 @@ $bash  Anaconda2-5.1.0-Linux-x86_64.sh
 
 ```bash
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh -u
-
 ```
 
 后面根据提示按回车或者输入yes即可，要注意一下在提示是否要在.bashrc文件中更新PATH变量时，一定要输入Yes。
 
 安装完毕之后执行如下命令让bash的配置文件即时生效
 
-'''bash
+```bash
 source ~/.bashrc
 
-'''
+```
 
 执行完之后执行python命令进行验证，如果安装成功会出现 "Anaconda"的字样：
 
-'''bash
+```bash
 $ python
 
 Python 2.7.14 |Anaconda, Inc.| (default, Dec  7 2017, 17:05:42) 
@@ -116,8 +115,7 @@ Python 2.7.14 |Anaconda, Inc.| (default, Dec  7 2017, 17:05:42)
 Type "help", "copyright", "credits" or "license" for more information.
 
 >>> 
-
-'''
+```
 
 
 建立一个 conda 计算环境vnpy
