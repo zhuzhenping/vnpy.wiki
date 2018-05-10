@@ -13,15 +13,21 @@
 ## 安装Debian
 
 ##安装Miniconda
+
 https://conda.io/miniconda.html
+
 https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
+
 $bash Miniconda2-latest-Linux-x86_64.sh
 
 建立一个 conda 计算环境vnpy
+
 $ conda create -n vnpy python=2.7
 
 激活环境,使用 conda 安装 vnpy
+
 $cd ~/miniconda2/envs
+
 ~/miniconda2/envs$ source activate vnpy
 
 
