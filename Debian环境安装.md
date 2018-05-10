@@ -67,7 +67,8 @@ MongoDB客户端方面推荐使用
 ```
 
 该脚本会自动安装vn.py的相关依赖库。 
- 
+
+把vnpy/vnpy/api/ctp/文件下的vnctpmd.so和vnctptd.so两个文件复制到vnpy/examples/VnTrader/下面。 
  
 ## 运行VnTrader
 
