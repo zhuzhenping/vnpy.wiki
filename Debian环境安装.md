@@ -27,15 +27,6 @@ https://repo.anaconda.com/archive/Anaconda2-5.1.0-Linux-x86_64.sh
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh
 
 
-
-##安装Miniconda
-
-https://conda.io/miniconda.html
-
-https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh
-
-$bash Miniconda2-latest-Linux-x86_64.sh
-
 建立一个 conda 计算环境vnpy
 
 $ conda create -n vnpy python=2.7
