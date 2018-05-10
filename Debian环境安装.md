@@ -18,6 +18,15 @@
 使用apt-get安装编译API相关的工具：
 #apt-get install git build-essential libboost-all-dev python-dev cmake
 
+##安装Anaconda
+
+https://www.anaconda.com/download/#linux
+
+https://repo.anaconda.com/archive/Anaconda2-5.1.0-Linux-x86_64.sh
+
+$bash  Anaconda2-5.1.0-Linux-x86_64.sh
+
+
 
 ##安装Miniconda
 
