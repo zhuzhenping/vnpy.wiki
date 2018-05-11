@@ -118,7 +118,9 @@ Type "help", "copyright", "credits" or "license" for more information.
 ```
 
 升级pip
+```bash
 $ pip install --upgrade pip
+```bash
 
 ## 安装vn.py
 
