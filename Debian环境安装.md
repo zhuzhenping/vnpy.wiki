@@ -127,6 +127,13 @@ $ pip install --upgrade pip
 
 ```
 
+升级conda
+
+```bash
+
+conda update -n base conda
+
+```
 ## 安装vn.py
 
 下载vn.py的最新发行版：[Releases](https://github.com/vnpy/vnpy/releases)
