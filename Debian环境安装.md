@@ -123,7 +123,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 $ pip install --upgrade pip
 
-```bash
+```
 
 ## 安装vn.py
 
