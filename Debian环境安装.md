@@ -134,6 +134,16 @@ $ pip install --upgrade pip
 conda update -n base conda
 
 ```
+
+安装ta-lib
+
+```bash
+
+$ conda install -c https://conda.anaconda.org/quantopian ta-lib
+
+
+```
+
 ## 安装vn.py
 
 下载vn.py的最新发行版：[Releases](https://github.com/vnpy/vnpy/releases)
@@ -194,8 +204,6 @@ $cd ~/miniconda2/envs
 
 
 
-安装ta-lib
-$ conda install -c https://conda.anaconda.org/quantopian ta-lib
 
 
  
