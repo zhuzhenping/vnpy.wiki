@@ -183,44 +183,16 @@ ImportError: twsapi.so: cannot open shared object file: No such file or director
 
 把vnpy/vnpy/api/ib/ibapi/linux/build/lib/twsapi.so复制到/usr/lib下面，解决此问题。
 
-建立一个 conda 计算环境vnpy
-```bash
-$ conda create -n vnpy python=2.7
-```
-
-
-激活环境,使用 conda 安装 vnpy
-
-$cd ~/miniconda2/envs
-
-~/miniconda2/envs$ source activate vnpy
-
-.
-
-
-
-使用pip安装MongoDB驱动和Qt黑色主题
-(vnpy)*****:~/miniconda2/envs$ pip install pymongo qdarkstyle
-
-
-
-
-
  
-```
-#cd /usr/lib/x86_64-linux-gnu
-# cp libboost_python-py27.so libboost_python-py27.so.1.58.0
-# cp libboost_thread.so   libboost_thread.so.1.58.0
-# cp libboost_system.so   libboost_system.so.1.58.0
-```
 
 打开vnpy/examples/VnTrader/run.py，把以下2行注释掉：
+
     #if system == 'Linux':
+
     #    me.addGateway(xtpGateway)
 
 
 
-出现下图所显示的界面，则说明安装成功：
 
 ![成功运行]( )
 
