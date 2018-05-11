@@ -10,7 +10,7 @@
 - [运行VnTrader](#运行VnTrader)
 
 
-## 安装Debian
+## 安装Debian9
 
 # 更新软件源
 打开/etc/apt/sources.list，把以下内容复制进去。
@@ -90,7 +90,7 @@ $bash  Anaconda2-5.1.0-Linux-x86_64.sh
 
 默认安装位置为/home/****/anaconda2/
 
-## 如果已安装Anaconda，更新命令为：
+# 如果已安装Anaconda，更新命令为：
 
 ```bash
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh -u
