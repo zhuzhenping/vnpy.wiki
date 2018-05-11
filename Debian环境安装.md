@@ -90,7 +90,7 @@ $bash  Anaconda2-5.1.0-Linux-x86_64.sh
 
 默认安装位置为/home/****/anaconda2/
 
-# 如果已安装Anaconda，更新命令为：
+### 如果已安装Anaconda，更新命令为：
 
 ```bash
 $bash  Anaconda2-5.1.0-Linux-x86_64.sh -u
