@@ -45,53 +45,20 @@ dbpath 是数据文件存储路径，logpath 是日志文件存储路径。
 MongoDB客户端方面推荐使用 
 
 
-## 使用apt-get安装编译API相关的工具：
+## 使用yum安装编译API相关的工具：
 
 ```bash
-#yum install git build-essential libboost-all-dev python-dev cmake
+#yum install git build-essential libboost-all-dev python-devel cmake
 
 ```
 
-## 安装Anaconda
-
-https://www.anaconda.com/download/#linux
-
-https://repo.anaconda.com/archive/Anaconda2-5.1.0-Linux-x86_64.sh
+## 安装virtualenv
 
 ```bash
-$bash  Anaconda2-5.1.0-Linux-x86_64.sh
-```
 
-默认安装位置为/home/****/anaconda2/
-
-### 如果已安装Anaconda，更新命令为：
+ pip install virtualenv
 
 ```bash
-$bash  Anaconda2-5.1.0-Linux-x86_64.sh -u
-```
-
-后面根据提示按回车或者输入yes即可，要注意一下在提示是否要在.bashrc文件中更新PATH变量时，一定要输入Yes。
-
-安装完毕之后执行如下命令让bash的配置文件即时生效
-
-```bash
-source ~/.bashrc
-
-```
-
-执行完之后执行python命令进行验证，如果安装成功会出现 "Anaconda"的字样：
-
-```bash
-$ python
-
-Python 2.7.14 |Anaconda, Inc.| (default, Dec  7 2017, 17:05:42) 
-
-[GCC 7.2.0] on linux2
-
-Type "help", "copyright", "credits" or "license" for more information.
-
->>> 
-```
 
 升级pip
 
@@ -100,23 +67,11 @@ Type "help", "copyright", "credits" or "license" for more information.
 $ pip install --upgrade pip
 
 ```
-
-升级conda
-
-```bash
-
-conda update -n base conda
-
-```
+ 
 
 安装ta-lib
 
-```bash
 
-$ conda install -c https://conda.anaconda.org/quantopian ta-lib
-
-
-```
 
 ## 安装vn.py
 
