@@ -10,7 +10,7 @@
 - [运行VnTrader](#运行VnTrader)
 
 
-## 安装Debian9
+## 安装CentOS7
 
 # 更新软件源
  
