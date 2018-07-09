@@ -13,33 +13,7 @@
 ## 安装Debian9
 
 # 更新软件源
-打开/etc/apt/sources.list，把以下内容复制进去。
-
-#deb http://deb.debian.org/debian stretch main
-
-#deb-src http://deb.debian.org/debian stretch main
-
-#deb http://deb.debian.org/debian stretch-updates main
-
-#deb-src http://deb.debian.org/debian stretch-updates main
-
-#deb http://security.debian.org/debian-security/ stretch/updates main
-
-#deb-src http://security.debian.org/debian-security/ stretch/updates main
-
-deb http://mirrors.163.com/debian stretch main non-free contrib
-
-deb http://mirrors.163.com/debian stretch-proposed-updates main contrib non-free
-
-deb-src http://mirrors.163.com/debian stretch main non-free contrib
-
-deb-src http://mirrors.163.com/debian stretch-proposed-updates main contrib non-free
-
-deb http://mirrors.163.com/debian-security stretch/updates main contrib non-free
-
-deb-src http://mirrors.163.com/debian-security stretch/updates main contrib non-free
-
-
+ 
 
 ## 安装MongoDB
 
