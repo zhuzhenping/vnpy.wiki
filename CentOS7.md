@@ -48,7 +48,8 @@ MongoDB客户端方面推荐使用
 ## 使用yum安装编译API相关的工具：
 
 ```bash
-#yum install git build-essential libboost-all-dev python-devel cmake
+#yum install git   libboost-all-dev python-devel cmake
+#yum install gcc gcc-c++ kernel-devel
 
 ```
 
