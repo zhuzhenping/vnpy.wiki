@@ -1,7 +1,7 @@
 **作者： zhuzhenping**
 
 **目录**
-- [安装Debian9](#安装Debian9)
+- [安装centos7](#安装centos7)
 - [更新软件源](#更新软件源)
 - [安装Python](#安装Python)
 - [安装依赖项](#安装依赖项)
