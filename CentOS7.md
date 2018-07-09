@@ -45,7 +45,7 @@ deb-src http://mirrors.163.com/debian-security stretch/updates main contrib non-
 
 ```bash
 
-#apt-get install mongodb
+#yum install mongodb
 
 ```
  MongoDB的数据文件和日志文件的具体位置：
@@ -74,7 +74,7 @@ MongoDB客户端方面推荐使用
 ## 使用apt-get安装编译API相关的工具：
 
 ```bash
-#apt-get install git build-essential libboost-all-dev python-dev cmake
+#yum install git build-essential libboost-all-dev python-dev cmake
 
 ```
 
